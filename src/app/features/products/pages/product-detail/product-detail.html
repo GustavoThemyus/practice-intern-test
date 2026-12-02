@@ -1,0 +1,38 @@
+@if (produto) {
+  <div class="detalhe">
+    <div class="galeria">
+      <img [src]="imagemSelecionada" class="imagem-principal" />
+      <div class="miniaturas">
+        @for (img of produto.galeria; track $index) {
+          <img
+            [src]="img"
+            class="miniatura"
+            [class.ativa]="img == imagemSelecionada ? true : false"
+            (click)="selecionarImagem(img)"
+          />
+        }
+      </div>
+    </div>
+
+    <div class="info">
+      <h2>{{ produto.nome }}</h2>
+      <p class="descricao">{{ produto.descricao }}</p>
+      <strong class="preco">{{ precoComDesconto(produto) }}</strong>
+      <p class="oferta">Oferta expira em {{ formatarTempo() }}</p>
+      <button type="button" (click)="comprar()">Comprar</button>
+    </div>
+  </div>
+
+  <section class="relacionados">
+    <h3>Você também pode gostar</h3>
+    <div class="lista-relacionados">
+      @for (p of relacionados; track $index) {
+        <div class="relacionado" (click)="verRelacionado(p)">
+          <img [src]="p.imagem" alt="imagem" />
+          <span>{{ p.nome }}</span>
+          <strong>{{ precoComDesconto(p) }}</strong>
+        </div>
+      }
+    </div>
+  </section>
+}

@@ -1,0 +1,62 @@
+import { Component, OnInit, inject } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
+import { ActivatedRoute } from '@angular/router';
+import { interval } from 'rxjs';
+
+@Component({
+  selector: 'app-product-detail',
+  templateUrl: './product-detail.html',
+  styleUrl: './product-detail.scss',
+})
+export class ProductDetail implements OnInit {
+  private http = inject(HttpClient);
+  private route = inject(ActivatedRoute);
+
+  produto: any;
+  relacionados: any = [];
+  imagemSelecionada: any;
+  tempoRestante: any = 3600;
+
+  ngOnInit() {
+    const id = this.route.snapshot.params['id'];
+
+    this.http.get('data/products.json').subscribe((data: any) => {
+      this.produto = data.filter((p: any) => p.id == id)[0];
+      this.imagemSelecionada = this.produto.imagem;
+      this.relacionados = data.filter((p: any) => p.id != this.produto.id).slice(0, 4);
+
+      interval(1000).subscribe(() => {
+        this.tempoRestante = this.tempoRestante - 1;
+        console.log('oferta expira em', this.tempoRestante);
+      });
+    });
+  }
+
+  precoComDesconto(p: any) {
+    return 'R$ ' + (p.preco - p.desconto).toFixed(2).replace('.', ',');
+  }
+
+  formatarTempo() {
+    var min = Math.floor(this.tempoRestante / 60);
+    var seg = this.tempoRestante % 60;
+    var resultado = '';
+    if (seg < 10) {
+      resultado = min + ':' + '0' + seg;
+    } else {
+      resultado = min + ':' + seg;
+    }
+    return resultado;
+  }
+
+  selecionarImagem(img: any) {
+    this.imagemSelecionada = img;
+  }
+
+  comprar() {
+    alert('Produto adicionado ao carrinho!');
+  }
+
+  verRelacionado(p: any) {
+    window.location.href = '/produtos/' + p.id;
+  }
+}

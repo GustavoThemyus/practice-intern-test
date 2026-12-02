@@ -1,0 +1,44 @@
+<section class="hero">
+  <img src="images/hero-banner.jpg" loading="lazy" class="hero-img" />
+</section>
+
+<div class="filtros">
+  <input type="text" placeholder="Buscar produto..." [(ngModel)]="busca" />
+
+  <select [(ngModel)]="categoria">
+    <option value="todas">Todas as categorias</option>
+    @for (c of getCategorias(); track $index) {
+      <option [value]="c">{{ c }}</option>
+    }
+  </select>
+
+  <select [(ngModel)]="ordem">
+    <option value="relevancia">Relevância</option>
+    <option value="menor">Menor preço</option>
+    <option value="maior">Maior preço</option>
+    <option value="nome">Nome (A–Z)</option>
+  </select>
+</div>
+
+<div class="grid">
+  @for (p of getProdutosFiltrados(); track $index) {
+    <div class="card" (click)="abrirProduto(p)">
+      <div class="card-imagem">
+        <img [src]="p.imagem" alt="imagem" />
+        @if (temDesconto(p) == true) {
+          <span class="badge">{{ getSeloDesconto(p) }} -{{ p.desconto }}%</span>
+        }
+      </div>
+      <div class="card-info">
+        <h3>{{ p.nome }}</h3>
+        @if (temDesconto(p) == true) {
+          <s class="preco-antigo">{{ formatarPreco(p.preco) }}</s>
+        }
+        <strong class="preco">{{ formatarPreco(precoFinal(p)) }}</strong>
+        <small>ou {{ calcularParcelas(p) }}x de {{ formatarPreco(precoFinal(p) / calcularParcelas(p)) }}</small>
+      </div>
+    </div>
+  } @empty {
+    <p>Nenhum produto encontrado.</p>
+  }
+</div>

@@ -1,0 +1,86 @@
+.hero-img {
+  width: 100%;
+  border-radius: 12px;
+  display: block;
+}
+
+.filtros {
+  display: flex;
+  gap: 12px;
+  margin: 24px 0;
+  flex-wrap: wrap;
+
+  input,
+  select {
+    padding: 10px 12px;
+    border: 1px solid #cfd4dc;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+
+  input {
+    flex: 1;
+    min-width: 200px;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 10%);
+  transition: transform 0.15s;
+
+  &:hover {
+    transform: translateY(-3px);
+  }
+}
+
+.card-imagem {
+  position: relative;
+
+  img {
+    width: 100%;
+    display: block;
+  }
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #e03131;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+.card-info {
+  padding: 12px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  h3 {
+    margin: 0 0 4px;
+    font-size: 1rem;
+  }
+}
+
+.preco-antigo {
+  color: #868e96;
+  font-size: 0.875rem;
+}
+
+.preco {
+  font-size: 1.25rem;
+  color: #2b8a3e;
+}

@@ -1,0 +1,17 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  background: #1f2430;
+
+  a {
+    color: #fff;
+    text-decoration: none;
+  }
+}
+
+.logo {
+  margin: 0;
+  font-size: 1.5rem;
+}

@@ -1,0 +1,1401 @@
+[
+  {
+    "id": 1,
+    "nome": "Fone Bluetooth Aurora",
+    "categoria": "audio",
+    "preco": 349.9,
+    "desconto": 10,
+    "descricao": "Fone Bluetooth Aurora: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-1-1.jpg",
+    "galeria": [
+      "images/produto-1-1.jpg",
+      "images/produto-1-2.jpg",
+      "images/produto-1-3.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Relógio Smart Pulse",
+    "categoria": "acessorios",
+    "preco": 899.0,
+    "desconto": 15,
+    "descricao": "Relógio Smart Pulse: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-2-1.jpg",
+    "galeria": [
+      "images/produto-2-1.jpg",
+      "images/produto-2-2.jpg",
+      "images/produto-2-3.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Tênis Corrida Vento",
+    "categoria": "esporte",
+    "preco": 459.9,
+    "desconto": 20,
+    "descricao": "Tênis Corrida Vento: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-3-1.jpg",
+    "galeria": [
+      "images/produto-3-1.jpg",
+      "images/produto-3-2.jpg",
+      "images/produto-3-3.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Mochila Urbana 25L",
+    "categoria": "acessorios",
+    "preco": 279.0,
+    "desconto": 0,
+    "descricao": "Mochila Urbana 25L: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-4-1.jpg",
+    "galeria": [
+      "images/produto-4-1.jpg",
+      "images/produto-4-2.jpg",
+      "images/produto-4-3.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Câmera Instantânea Flash",
+    "categoria": "foto",
+    "preco": 649.0,
+    "desconto": 5,
+    "descricao": "Câmera Instantânea Flash: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-5-1.png",
+    "galeria": [
+      "images/produto-5-1.png",
+      "images/produto-5-2.jpg",
+      "images/produto-5-3.jpg"
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Óculos de Sol Horizonte",
+    "categoria": "acessorios",
+    "preco": 199.9,
+    "desconto": 30,
+    "descricao": "Óculos de Sol Horizonte: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-6-1.jpg",
+    "galeria": [
+      "images/produto-6-1.jpg",
+      "images/produto-6-2.jpg",
+      "images/produto-6-3.jpg"
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Cafeteira Expresso Bruma",
+    "categoria": "casa",
+    "preco": 1199.0,
+    "desconto": 12,
+    "descricao": "Cafeteira Expresso Bruma: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-7-1.jpg",
+    "galeria": [
+      "images/produto-7-1.jpg",
+      "images/produto-7-2.jpg",
+      "images/produto-7-3.jpg"
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Luminária Pendente Lume",
+    "categoria": "casa",
+    "preco": 389.0,
+    "desconto": 0,
+    "descricao": "Luminária Pendente Lume: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-8-1.jpg",
+    "galeria": [
+      "images/produto-8-1.jpg",
+      "images/produto-8-2.jpg",
+      "images/produto-8-3.jpg"
+    ]
+  },
+  {
+    "id": 9,
+    "nome": "Fone Zênite",
+    "categoria": "audio",
+    "preco": 899.99,
+    "desconto": 0,
+    "descricao": "Fone Zênite: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-9-1.jpg",
+    "galeria": [
+      "images/produto-9-1.jpg",
+      "images/produto-9-2.jpg",
+      "images/produto-9-3.jpg"
+    ]
+  },
+  {
+    "id": 10,
+    "nome": "Carteira Terra",
+    "categoria": "acessorios",
+    "preco": 449.99,
+    "desconto": 30,
+    "descricao": "Carteira Terra: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-10-1.jpg",
+    "galeria": [
+      "images/produto-10-1.jpg",
+      "images/produto-10-2.jpg",
+      "images/produto-10-3.jpg"
+    ]
+  },
+  {
+    "id": 11,
+    "nome": "Tapete de Yoga Neon",
+    "categoria": "esporte",
+    "preco": 49.99,
+    "desconto": 0,
+    "descricao": "Tapete de Yoga Neon: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-11-1.jpg",
+    "galeria": [
+      "images/produto-11-1.jpg",
+      "images/produto-11-2.jpg",
+      "images/produto-11-3.jpg"
+    ]
+  },
+  {
+    "id": 12,
+    "nome": "Câmera Fênix",
+    "categoria": "foto",
+    "preco": 599,
+    "desconto": 25,
+    "descricao": "Câmera Fênix: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-12-1.jpg",
+    "galeria": [
+      "images/produto-12-1.jpg",
+      "images/produto-12-2.jpg",
+      "images/produto-12-3.jpg"
+    ]
+  },
+  {
+    "id": 13,
+    "nome": "Liquidificador Orion",
+    "categoria": "casa ",
+    "preco": 299.9,
+    "desconto": 30,
+    "descricao": "Liquidificador Orion: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-13-1.jpg",
+    "galeria": [
+      "images/produto-13-1.jpg",
+      "images/produto-13-2.jpg",
+      "images/produto-13-3.jpg"
+    ]
+  },
+  {
+    "id": 14,
+    "nome": "Teclado Zênite",
+    "categoria": "INFORMATICA",
+    "preco": 199.9,
+    "desconto": 25,
+    "descricao": "Teclado Zênite: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-14-1.jpg",
+    "galeria": [
+      "images/produto-14-1.jpg",
+      "images/produto-14-2.jpg",
+      "images/produto-14-3.jpg"
+    ]
+  },
+  {
+    "id": 15,
+    "nome": "Caixa de Som Neon",
+    "categoria": "audio ",
+    "preco": 299.9,
+    "desconto": 20,
+    "descricao": "Caixa de Som Neon: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-15-1.jpg",
+    "galeria": [
+      "images/produto-15-1.jpg",
+      "images/produto-15-2.jpg",
+      "images/produto-15-3.jpg"
+    ]
+  },
+  {
+    "id": 16,
+    "nome": "Relógio Delta",
+    "categoria": "acessorios",
+    "preco": 899.9,
+    "desconto": 0,
+    "descricao": "Relógio Delta: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-16-1.jpg",
+    "galeria": [
+      "images/produto-16-1.jpg",
+      "images/produto-16-2.jpg",
+      "images/produto-16-3.jpg"
+    ]
+  },
+  {
+    "id": 17,
+    "nome": "Tapete de Yoga Eco",
+    "categoria": "esporte",
+    "preco": 1299.9,
+    "desconto": 20,
+    "descricao": "Tapete de Yoga Eco: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-17-1.jpg",
+    "galeria": [
+      "images/produto-17-1.jpg",
+      "images/produto-17-2.jpg",
+      "images/produto-17-3.jpg"
+    ]
+  },
+  {
+    "id": 18,
+    "nome": "Lente Sol",
+    "categoria": "foto",
+    "preco": 599.99,
+    "desconto": 30,
+    "descricao": "Lente Sol: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-18-1.jpg",
+    "galeria": [
+      "images/produto-18-1.jpg",
+      "images/produto-18-2.jpg",
+      "images/produto-18-3.jpg"
+    ]
+  },
+  {
+    "id": 19,
+    "nome": "Luminária Neon",
+    "categoria": "Casa",
+    "preco": 49.99,
+    "desconto": 30,
+    "descricao": "Luminária Neon: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-19-1.jpg",
+    "galeria": [
+      "images/produto-19-1.jpg",
+      "images/produto-19-2.jpg",
+      "images/produto-19-3.jpg"
+    ]
+  },
+  {
+    "id": 20,
+    "nome": "Teclado Terra",
+    "categoria": "informatica",
+    "preco": 99.9,
+    "desconto": 5,
+    "descricao": "Teclado Terra: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-20-1.jpg",
+    "galeria": [
+      "images/produto-20-1.jpg",
+      "images/produto-20-2.jpg",
+      "images/produto-20-3.jpg"
+    ]
+  },
+  {
+    "id": 21,
+    "nome": "Fone Maré",
+    "categoria": "audio",
+    "preco": 899.9,
+    "desconto": 30,
+    "descricao": "Fone Maré: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-21-1.jpg",
+    "galeria": [
+      "images/produto-21-1.jpg",
+      "images/produto-21-2.jpg",
+      "images/produto-21-3.jpg"
+    ]
+  },
+  {
+    "id": 22,
+    "nome": "Boné Fênix",
+    "categoria": "acessorios",
+    "preco": 899.99,
+    "desconto": 25,
+    "descricao": "Boné Fênix: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-22-1.jpg",
+    "galeria": [
+      "images/produto-22-1.jpg",
+      "images/produto-22-2.jpg",
+      "images/produto-22-3.jpg"
+    ]
+  },
+  {
+    "id": 23,
+    "nome": "Tapete de Yoga Sol",
+    "categoria": "esportes",
+    "preco": 49,
+    "desconto": 0,
+    "descricao": "Tapete de Yoga Sol: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-23-1.jpg",
+    "galeria": [
+      "images/produto-23-1.jpg",
+      "images/produto-23-2.jpg",
+      "images/produto-23-3.jpg"
+    ]
+  },
+  {
+    "id": 24,
+    "nome": "Ring Light Eco",
+    "categoria": "foto",
+    "preco": 299,
+    "desconto": 10,
+    "descricao": "Ring Light Eco: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-24-1.jpg",
+    "galeria": [
+      "images/produto-24-1.jpg",
+      "images/produto-24-2.jpg",
+      "images/produto-24-3.jpg"
+    ]
+  },
+  {
+    "id": 25,
+    "nome": "Vaso Maré",
+    "categoria": "casa",
+    "preco": 599.9,
+    "desconto": 30,
+    "descricao": "Vaso Maré: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-25-1.jpg",
+    "galeria": [
+      "images/produto-25-1.jpg",
+      "images/produto-25-2.jpg",
+      "images/produto-25-3.jpg"
+    ]
+  },
+  {
+    "id": 26,
+    "nome": "Teclado Fênix",
+    "categoria": "Informática",
+    "preco": 599.99,
+    "desconto": 30,
+    "descricao": "Teclado Fênix: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-26-1.jpg",
+    "galeria": [
+      "images/produto-26-1.jpg",
+      "images/produto-26-2.jpg",
+      "images/produto-26-3.jpg"
+    ]
+  },
+  {
+    "id": 27,
+    "nome": "Soundbar Maré",
+    "categoria": "audio",
+    "preco": 99.9,
+    "desconto": 25,
+    "descricao": "Soundbar Maré: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-27-1.jpg",
+    "galeria": [
+      "images/produto-27-1.jpg",
+      "images/produto-27-2.jpg",
+      "images/produto-27-3.jpg"
+    ]
+  },
+  {
+    "id": 28,
+    "nome": "Relógio Atlas",
+    "categoria": "acessorios",
+    "preco": 299,
+    "desconto": 5,
+    "descricao": "Relógio Atlas: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-28-1.jpg",
+    "galeria": [
+      "images/produto-28-1.jpg",
+      "images/produto-28-2.jpg",
+      "images/produto-28-3.jpg"
+    ]
+  },
+  {
+    "id": 29,
+    "nome": "Tapete de Yoga Brisa",
+    "categoria": "esporte",
+    "preco": 49,
+    "desconto": 0,
+    "descricao": "Tapete de Yoga Brisa: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-29-1.jpg",
+    "galeria": [
+      "images/produto-29-1.jpg",
+      "images/produto-29-2.jpg",
+      "images/produto-29-3.jpg"
+    ]
+  },
+  {
+    "id": 30,
+    "nome": "Ring Light Neon",
+    "categoria": "foto",
+    "preco": 79.99,
+    "desconto": 5,
+    "descricao": "Ring Light Neon: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-30-1.jpg",
+    "galeria": [
+      "images/produto-30-1.jpg",
+      "images/produto-30-2.jpg",
+      "images/produto-30-3.jpg"
+    ]
+  },
+  {
+    "id": 31,
+    "nome": "Cafeteira Vento",
+    "categoria": "casa",
+    "preco": 899.9,
+    "desconto": 15,
+    "descricao": "Cafeteira Vento: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-31-1.jpg",
+    "galeria": [
+      "images/produto-31-1.jpg",
+      "images/produto-31-2.jpg",
+      "images/produto-31-3.jpg"
+    ]
+  },
+  {
+    "id": 32,
+    "nome": "Mouse Aurora",
+    "categoria": "INFORMATICA",
+    "preco": 1299.9,
+    "desconto": 0,
+    "descricao": "Mouse Aurora: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-32-1.jpg",
+    "galeria": [
+      "images/produto-32-1.jpg",
+      "images/produto-32-2.jpg",
+      "images/produto-32-3.jpg"
+    ]
+  },
+  {
+    "id": 33,
+    "nome": "Headset Vega",
+    "categoria": "audio",
+    "preco": 99.99,
+    "desconto": 30,
+    "descricao": "Headset Vega: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-33-1.jpg",
+    "galeria": [
+      "images/produto-33-1.jpg",
+      "images/produto-33-2.jpg",
+      "images/produto-33-3.jpg"
+    ]
+  },
+  {
+    "id": 34,
+    "nome": "Cinto Pulse",
+    "categoria": "acessorios",
+    "preco": 99,
+    "desconto": 10,
+    "descricao": "Cinto Pulse: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-34-1.jpg",
+    "galeria": [
+      "images/produto-34-1.jpg",
+      "images/produto-34-2.jpg",
+      "images/produto-34-3.jpg"
+    ]
+  },
+  {
+    "id": 35,
+    "nome": "Halter Sol",
+    "categoria": "Esporte",
+    "preco": 899,
+    "desconto": 20,
+    "descricao": "Halter Sol: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-35-1.jpg",
+    "galeria": [
+      "images/produto-35-1.jpg",
+      "images/produto-35-2.jpg",
+      "images/produto-35-3.jpg"
+    ]
+  },
+  {
+    "id": 36,
+    "nome": "Câmera Vento",
+    "categoria": "Foto",
+    "preco": 49.9,
+    "desconto": 15,
+    "descricao": "Câmera Vento: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-36-1.jpg",
+    "galeria": [
+      "images/produto-36-1.jpg",
+      "images/produto-36-2.jpg",
+      "images/produto-36-3.jpg"
+    ]
+  },
+  {
+    "id": 37,
+    "nome": "Luminária Aurora",
+    "categoria": "casa",
+    "preco": 299.99,
+    "desconto": 10,
+    "descricao": "Luminária Aurora: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-37-1.jpg",
+    "galeria": [
+      "images/produto-37-1.jpg",
+      "images/produto-37-2.jpg",
+      "images/produto-37-3.jpg"
+    ]
+  },
+  {
+    "id": 38,
+    "nome": "Webcam Zênite",
+    "categoria": "informatica",
+    "preco": 599.9,
+    "desconto": 0,
+    "descricao": "Webcam Zênite: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-38-1.jpg",
+    "galeria": [
+      "images/produto-38-1.jpg",
+      "images/produto-38-2.jpg",
+      "images/produto-38-3.jpg"
+    ]
+  },
+  {
+    "id": 39,
+    "nome": "Pulseira Orion",
+    "categoria": "acessorios",
+    "preco": 299.9,
+    "desconto": 5,
+    "descricao": "Pulseira Orion: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-39-1.jpg",
+    "galeria": [
+      "images/produto-39-1.jpg",
+      "images/produto-39-2.jpg",
+      "images/produto-39-3.jpg"
+    ]
+  },
+  {
+    "id": 40,
+    "nome": "Tênis Quartzo",
+    "categoria": "Esporte",
+    "preco": 99,
+    "desconto": 30,
+    "descricao": "Tênis Quartzo: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-40-1.jpg",
+    "galeria": [
+      "images/produto-40-1.jpg",
+      "images/produto-40-2.jpg",
+      "images/produto-40-3.jpg"
+    ]
+  },
+  {
+    "id": 41,
+    "nome": "Câmera Maré",
+    "categoria": "foto",
+    "preco": 149.9,
+    "desconto": 0,
+    "descricao": "Câmera Maré: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-41-1.jpg",
+    "galeria": [
+      "images/produto-41-1.jpg",
+      "images/produto-41-2.jpg",
+      "images/produto-41-3.jpg"
+    ]
+  },
+  {
+    "id": 42,
+    "nome": "Cafeteira Eco",
+    "categoria": "Casa e Decoração",
+    "preco": 99,
+    "desconto": 0,
+    "descricao": "Cafeteira Eco: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-42-1.png",
+    "galeria": [
+      "images/produto-42-1.png",
+      "images/produto-42-2.jpg",
+      "images/produto-42-3.jpg"
+    ]
+  },
+  {
+    "id": 43,
+    "nome": "Webcam Atlas",
+    "categoria": "informatica",
+    "preco": 449,
+    "desconto": 20,
+    "descricao": "Webcam Atlas: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-43-1.jpg",
+    "galeria": [
+      "images/produto-43-1.jpg",
+      "images/produto-43-2.jpg",
+      "images/produto-43-3.jpg"
+    ]
+  },
+  {
+    "id": 44,
+    "nome": "Soundbar Lume",
+    "categoria": "audio ",
+    "preco": 599.9,
+    "desconto": 20,
+    "descricao": "Soundbar Lume: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-44-1.jpg",
+    "galeria": [
+      "images/produto-44-1.jpg",
+      "images/produto-44-2.jpg",
+      "images/produto-44-3.jpg"
+    ]
+  },
+  {
+    "id": 45,
+    "nome": "Cinto Maré",
+    "categoria": "Acessorios",
+    "preco": 599.9,
+    "desconto": 0,
+    "descricao": "Cinto Maré: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-45-1.jpg",
+    "galeria": [
+      "images/produto-45-1.jpg",
+      "images/produto-45-2.jpg",
+      "images/produto-45-3.jpg"
+    ]
+  },
+  {
+    "id": 46,
+    "nome": "Halter Eco",
+    "categoria": "esporte",
+    "preco": 79,
+    "desconto": 5,
+    "descricao": "Halter Eco: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-46-1.jpg",
+    "galeria": [
+      "images/produto-46-1.jpg",
+      "images/produto-46-2.jpg",
+      "images/produto-46-3.jpg"
+    ]
+  },
+  {
+    "id": 47,
+    "nome": "Câmera Pulse",
+    "categoria": "foto",
+    "preco": 299.9,
+    "desconto": 30,
+    "descricao": "Câmera Pulse: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-47-1.jpg",
+    "galeria": [
+      "images/produto-47-1.jpg",
+      "images/produto-47-2.jpg",
+      "images/produto-47-3.jpg"
+    ]
+  },
+  {
+    "id": 48,
+    "nome": "Cafeteira Aurora",
+    "categoria": "Casa",
+    "preco": 299.99,
+    "desconto": 30,
+    "descricao": "Cafeteira Aurora: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-48-1.jpg",
+    "galeria": [
+      "images/produto-48-1.jpg",
+      "images/produto-48-2.jpg",
+      "images/produto-48-3.jpg"
+    ]
+  },
+  {
+    "id": 49,
+    "nome": "Mouse Vento",
+    "categoria": "informatica",
+    "preco": 199.99,
+    "desconto": 5,
+    "descricao": "Mouse Vento: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-49-1.jpg",
+    "galeria": [
+      "images/produto-49-1.jpg",
+      "images/produto-49-2.jpg",
+      "images/produto-49-3.jpg"
+    ]
+  },
+  {
+    "id": 50,
+    "nome": "Headset Fênix",
+    "categoria": "audio",
+    "preco": 899,
+    "desconto": 0,
+    "descricao": "Headset Fênix: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-50-1.jpg",
+    "galeria": [
+      "images/produto-50-1.jpg",
+      "images/produto-50-2.jpg",
+      "images/produto-50-3.jpg"
+    ]
+  },
+  {
+    "id": 51,
+    "nome": "Cinto Vento",
+    "categoria": "acessorios",
+    "preco": 99,
+    "desconto": 0,
+    "descricao": "Cinto Vento: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-51-1.jpg",
+    "galeria": [
+      "images/produto-51-1.jpg",
+      "images/produto-51-2.jpg",
+      "images/produto-51-3.jpg"
+    ]
+  },
+  {
+    "id": 52,
+    "nome": "Garrafa Térmica Lume",
+    "categoria": "esporte",
+    "preco": 79.99,
+    "desconto": 15,
+    "descricao": "Garrafa Térmica Lume: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-52-1.jpg",
+    "galeria": [
+      "images/produto-52-1.jpg",
+      "images/produto-52-2.jpg",
+      "images/produto-52-3.jpg"
+    ]
+  },
+  {
+    "id": 53,
+    "nome": "Lente Neon",
+    "categoria": "foto",
+    "preco": 199.9,
+    "desconto": 0,
+    "descricao": "Lente Neon: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-53-1.jpg",
+    "galeria": [
+      "images/produto-53-1.jpg",
+      "images/produto-53-2.jpg",
+      "images/produto-53-3.jpg"
+    ]
+  },
+  {
+    "id": 54,
+    "nome": "Liquidificador Atlas",
+    "categoria": "casa ",
+    "preco": 199.9,
+    "desconto": 0,
+    "descricao": "Liquidificador Atlas: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-54-1.jpg",
+    "galeria": [
+      "images/produto-54-1.jpg",
+      "images/produto-54-2.jpg",
+      "images/produto-54-3.jpg"
+    ]
+  },
+  {
+    "id": 55,
+    "nome": "Teclado Vento",
+    "categoria": "informática",
+    "preco": 79,
+    "desconto": 30,
+    "descricao": "Teclado Vento: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-55-1.jpg",
+    "galeria": [
+      "images/produto-55-1.jpg",
+      "images/produto-55-2.jpg",
+      "images/produto-55-3.jpg"
+    ]
+  },
+  {
+    "id": 56,
+    "nome": "Headset Prisma",
+    "categoria": "áudio",
+    "preco": 1299.99,
+    "desconto": 0,
+    "descricao": "Headset Prisma: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-56-1.jpg",
+    "galeria": [
+      "images/produto-56-1.jpg",
+      "images/produto-56-2.jpg",
+      "images/produto-56-3.jpg"
+    ]
+  },
+  {
+    "id": 57,
+    "nome": "Boné Zênite",
+    "categoria": "acessorios",
+    "preco": 1299.9,
+    "desconto": 20,
+    "descricao": "Boné Zênite: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-57-1.jpg",
+    "galeria": [
+      "images/produto-57-1.jpg",
+      "images/produto-57-2.jpg",
+      "images/produto-57-3.jpg"
+    ]
+  },
+  {
+    "id": 58,
+    "nome": "Tênis Prisma",
+    "categoria": "",
+    "preco": 199.9,
+    "desconto": 10,
+    "descricao": "Tênis Prisma: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-58-1.jpg",
+    "galeria": [
+      "images/produto-58-1.jpg",
+      "images/produto-58-2.jpg",
+      "images/produto-58-3.jpg"
+    ]
+  },
+  {
+    "id": 59,
+    "nome": "Lente Nimbus",
+    "categoria": "foto",
+    "preco": 449,
+    "desconto": 10,
+    "descricao": "Lente Nimbus: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-59-1.jpg",
+    "galeria": [
+      "images/produto-59-1.jpg",
+      "images/produto-59-2.jpg",
+      "images/produto-59-3.jpg"
+    ]
+  },
+  {
+    "id": 60,
+    "nome": "Liquidificador Fênix",
+    "categoria": "casa",
+    "preco": 79.9,
+    "desconto": 20,
+    "descricao": "Liquidificador Fênix: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-60-1.jpg",
+    "galeria": [
+      "images/produto-60-1.jpg",
+      "images/produto-60-2.jpg",
+      "images/produto-60-3.jpg"
+    ]
+  },
+  {
+    "id": 61,
+    "nome": "Monitor Neon",
+    "categoria": "informatica",
+    "preco": 899.9,
+    "desconto": 5,
+    "descricao": "Monitor Neon: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-61-1.jpg",
+    "galeria": [
+      "images/produto-61-1.jpg",
+      "images/produto-61-2.jpg",
+      "images/produto-61-3.jpg"
+    ]
+  },
+  {
+    "id": 62,
+    "nome": "Headset Nimbus",
+    "categoria": "audio",
+    "preco": 79,
+    "desconto": 0,
+    "descricao": "Headset Nimbus: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-62-1.jpg",
+    "galeria": [
+      "images/produto-62-1.jpg",
+      "images/produto-62-2.jpg",
+      "images/produto-62-3.jpg"
+    ]
+  },
+  {
+    "id": 63,
+    "nome": "Relógio Nimbus",
+    "categoria": "acessórios",
+    "preco": 1299.99,
+    "desconto": 10,
+    "descricao": "Relógio Nimbus: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-63-1.jpg",
+    "galeria": [
+      "images/produto-63-1.jpg",
+      "images/produto-63-2.jpg",
+      "images/produto-63-3.jpg"
+    ]
+  },
+  {
+    "id": 64,
+    "nome": "Tênis Sol",
+    "categoria": "esporte",
+    "preco": 299.9,
+    "desconto": 20,
+    "descricao": "Tênis Sol: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-64-1.jpg",
+    "galeria": [
+      "images/produto-64-1.jpg",
+      "images/produto-64-2.jpg",
+      "images/produto-64-3.jpg"
+    ]
+  },
+  {
+    "id": 65,
+    "nome": "Ring Light Vega",
+    "categoria": "foto",
+    "preco": 149,
+    "desconto": 0,
+    "descricao": "Ring Light Vega: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-65-1.jpg",
+    "galeria": [
+      "images/produto-65-1.jpg",
+      "images/produto-65-2.jpg",
+      "images/produto-65-3.jpg"
+    ]
+  },
+  {
+    "id": 66,
+    "nome": "Almofada Aurora",
+    "categoria": "casa",
+    "preco": 899.99,
+    "desconto": 30,
+    "descricao": "Almofada Aurora: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-66-1.jpg",
+    "galeria": [
+      "images/produto-66-1.jpg",
+      "images/produto-66-2.jpg",
+      "images/produto-66-3.jpg"
+    ]
+  },
+  {
+    "id": 67,
+    "nome": "Caixa de Som Vega",
+    "categoria": "audio ",
+    "preco": 899.9,
+    "desconto": 20,
+    "descricao": "Caixa de Som Vega: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-67-1.jpg",
+    "galeria": [
+      "images/produto-67-1.jpg",
+      "images/produto-67-2.jpg",
+      "images/produto-67-3.jpg"
+    ]
+  },
+  {
+    "id": 68,
+    "nome": "Cinto Zênite",
+    "categoria": "Acessorios",
+    "preco": 1299,
+    "desconto": 0,
+    "descricao": "Cinto Zênite: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-68-1.jpg",
+    "galeria": [
+      "images/produto-68-1.jpg",
+      "images/produto-68-2.jpg",
+      "images/produto-68-3.jpg"
+    ]
+  },
+  {
+    "id": 69,
+    "nome": "Halter Nimbus",
+    "categoria": "esporte",
+    "preco": 899.9,
+    "desconto": 15,
+    "descricao": "Halter Nimbus: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-69-1.jpg",
+    "galeria": [
+      "images/produto-69-1.jpg",
+      "images/produto-69-2.jpg",
+      "images/produto-69-3.jpg"
+    ]
+  },
+  {
+    "id": 70,
+    "nome": "Luminária Vega",
+    "categoria": "casa",
+    "preco": 149.99,
+    "desconto": 30,
+    "descricao": "Luminária Vega: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-70-1.jpg",
+    "galeria": [
+      "images/produto-70-1.jpg",
+      "images/produto-70-2.jpg",
+      "images/produto-70-3.jpg"
+    ]
+  },
+  {
+    "id": 71,
+    "nome": "Mouse Delta",
+    "categoria": "informatica",
+    "preco": 299,
+    "desconto": 30,
+    "descricao": "Mouse Delta: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-71-1.jpg",
+    "galeria": [
+      "images/produto-71-1.jpg",
+      "images/produto-71-2.jpg",
+      "images/produto-71-3.jpg"
+    ]
+  },
+  {
+    "id": 72,
+    "nome": "Soundbar Zênite",
+    "categoria": "audio",
+    "preco": 299.9,
+    "desconto": 25,
+    "descricao": "Soundbar Zênite: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-72-1.jpg",
+    "galeria": [
+      "images/produto-72-1.jpg",
+      "images/produto-72-2.jpg",
+      "images/produto-72-3.jpg"
+    ]
+  },
+  {
+    "id": 73,
+    "nome": "Boné Quartzo",
+    "categoria": "acessorios",
+    "preco": 1299.9,
+    "desconto": 5,
+    "descricao": "Boné Quartzo: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-73-1.jpg",
+    "galeria": [
+      "images/produto-73-1.jpg",
+      "images/produto-73-2.jpg",
+      "images/produto-73-3.jpg"
+    ]
+  },
+  {
+    "id": 74,
+    "nome": "Bola Sol",
+    "categoria": "Esporte",
+    "preco": 299.99,
+    "desconto": 20,
+    "descricao": "Bola Sol: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-74-1.jpg",
+    "galeria": [
+      "images/produto-74-1.jpg",
+      "images/produto-74-2.jpg",
+      "images/produto-74-3.jpg"
+    ]
+  },
+  {
+    "id": 75,
+    "nome": "Câmera Lume",
+    "categoria": "fotografia",
+    "preco": 899.99,
+    "desconto": 10,
+    "descricao": "Câmera Lume: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-75-1.jpg",
+    "galeria": [
+      "images/produto-75-1.jpg",
+      "images/produto-75-2.jpg",
+      "images/produto-75-3.jpg"
+    ]
+  },
+  {
+    "id": 76,
+    "nome": "Teclado Quartzo",
+    "categoria": "INFORMATICA",
+    "preco": 1299.9,
+    "desconto": 0,
+    "descricao": "Teclado Quartzo: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-76-1.jpg",
+    "galeria": [
+      "images/produto-76-1.jpg",
+      "images/produto-76-2.jpg",
+      "images/produto-76-3.jpg"
+    ]
+  },
+  {
+    "id": 77,
+    "nome": "Microfone Delta",
+    "categoria": "audio",
+    "preco": 899.99,
+    "desconto": 0,
+    "descricao": "Microfone Delta: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-77-1.png",
+    "galeria": [
+      "images/produto-77-1.png",
+      "images/produto-77-2.jpg",
+      "images/produto-77-3.jpg"
+    ]
+  },
+  {
+    "id": 78,
+    "nome": "Pulseira Vento",
+    "categoria": "Acessorios",
+    "preco": 449.9,
+    "desconto": 30,
+    "descricao": "Pulseira Vento: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-78-1.jpg",
+    "galeria": [
+      "images/produto-78-1.jpg",
+      "images/produto-78-2.jpg",
+      "images/produto-78-3.jpg"
+    ]
+  },
+  {
+    "id": 79,
+    "nome": "Garrafa Térmica Fênix",
+    "categoria": "Esportes ",
+    "preco": 149,
+    "desconto": 10,
+    "descricao": "Garrafa Térmica Fênix: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-79-1.jpg",
+    "galeria": [
+      "images/produto-79-1.jpg",
+      "images/produto-79-2.jpg",
+      "images/produto-79-3.jpg"
+    ]
+  },
+  {
+    "id": 80,
+    "nome": "Lente Quartzo",
+    "categoria": "Foto",
+    "preco": 449,
+    "desconto": 0,
+    "descricao": "Lente Quartzo: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-80-1.jpg",
+    "galeria": [
+      "images/produto-80-1.jpg",
+      "images/produto-80-2.jpg",
+      "images/produto-80-3.jpg"
+    ]
+  },
+  {
+    "id": 81,
+    "nome": "Almofada Trilha",
+    "categoria": "casa",
+    "preco": 299.99,
+    "desconto": 0,
+    "descricao": "Almofada Trilha: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-81-1.jpg",
+    "galeria": [
+      "images/produto-81-1.jpg",
+      "images/produto-81-2.jpg",
+      "images/produto-81-3.jpg"
+    ]
+  },
+  {
+    "id": 82,
+    "nome": "Hub USB Aurora",
+    "categoria": "INFORMATICA",
+    "preco": 99,
+    "desconto": 0,
+    "descricao": "Hub USB Aurora: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-82-1.jpg",
+    "galeria": [
+      "images/produto-82-1.jpg",
+      "images/produto-82-2.jpg",
+      "images/produto-82-3.jpg"
+    ]
+  },
+  {
+    "id": 83,
+    "nome": "Fone Eco",
+    "categoria": "audio",
+    "preco": 49.9,
+    "desconto": 0,
+    "descricao": "Fone Eco: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-83-1.jpg",
+    "galeria": [
+      "images/produto-83-1.jpg",
+      "images/produto-83-2.jpg",
+      "images/produto-83-3.jpg"
+    ]
+  },
+  {
+    "id": 84,
+    "nome": "Cinto Fênix",
+    "preco": 1299.99,
+    "desconto": 5,
+    "descricao": "Cinto Fênix: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-84-1.jpg",
+    "galeria": [
+      "images/produto-84-1.jpg",
+      "images/produto-84-2.jpg",
+      "images/produto-84-3.jpg"
+    ]
+  },
+  {
+    "id": 85,
+    "nome": "Bola Vento",
+    "categoria": "esporte",
+    "preco": 599,
+    "desconto": 0,
+    "descricao": "Bola Vento: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-85-1.jpg",
+    "galeria": [
+      "images/produto-85-1.jpg",
+      "images/produto-85-2.jpg",
+      "images/produto-85-3.jpg"
+    ]
+  },
+  {
+    "id": 86,
+    "nome": "Ring Light Atlas",
+    "categoria": "foto",
+    "preco": 79.9,
+    "desconto": 25,
+    "descricao": "Ring Light Atlas: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-86-1.jpg",
+    "galeria": [
+      "images/produto-86-1.jpg",
+      "images/produto-86-2.jpg",
+      "images/produto-86-3.jpg"
+    ]
+  },
+  {
+    "id": 87,
+    "nome": "Vaso Vento",
+    "categoria": "casa",
+    "preco": 149.9,
+    "desconto": 25,
+    "descricao": "Vaso Vento: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-87-1.jpg",
+    "galeria": [
+      "images/produto-87-1.jpg",
+      "images/produto-87-2.jpg",
+      "images/produto-87-3.jpg"
+    ]
+  },
+  {
+    "id": 88,
+    "nome": "Hub USB Prisma",
+    "categoria": "Informática",
+    "preco": 599.9,
+    "desconto": 10,
+    "descricao": "Hub USB Prisma: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-88-1.jpg",
+    "galeria": [
+      "images/produto-88-1.jpg",
+      "images/produto-88-2.jpg",
+      "images/produto-88-3.jpg"
+    ]
+  },
+  {
+    "id": 89,
+    "nome": "Caixa de Som Lume",
+    "categoria": "audio ",
+    "preco": 299.99,
+    "desconto": 25,
+    "descricao": "Caixa de Som Lume: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-89-1.jpg",
+    "galeria": [
+      "images/produto-89-1.jpg",
+      "images/produto-89-2.jpg",
+      "images/produto-89-3.jpg"
+    ]
+  },
+  {
+    "id": 90,
+    "nome": "Bola Orion",
+    "categoria": "esporte",
+    "preco": 149.99,
+    "desconto": 15,
+    "descricao": "Bola Orion: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-90-1.jpg",
+    "galeria": [
+      "images/produto-90-1.jpg",
+      "images/produto-90-2.jpg",
+      "images/produto-90-3.jpg"
+    ]
+  },
+  {
+    "id": 91,
+    "nome": "Almofada Delta",
+    "categoria": "casa ",
+    "preco": 1299.99,
+    "desconto": 0,
+    "descricao": "Almofada Delta: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-91-1.jpg",
+    "galeria": [
+      "images/produto-91-1.jpg",
+      "images/produto-91-2.jpg",
+      "images/produto-91-3.jpg"
+    ]
+  },
+  {
+    "id": 92,
+    "nome": "Soundbar Vento",
+    "categoria": "áudio",
+    "preco": 199,
+    "desconto": 30,
+    "descricao": "Soundbar Vento: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-92-1.jpg",
+    "galeria": [
+      "images/produto-92-1.jpg",
+      "images/produto-92-2.jpg",
+      "images/produto-92-3.jpg"
+    ]
+  },
+  {
+    "id": 93,
+    "nome": "Cinto Vega",
+    "categoria": "Acessórios",
+    "preco": 899,
+    "desconto": 10,
+    "descricao": "Cinto Vega: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-93-1.jpg",
+    "galeria": [
+      "images/produto-93-1.jpg",
+      "images/produto-93-2.jpg",
+      "images/produto-93-3.jpg"
+    ]
+  },
+  {
+    "id": 94,
+    "nome": "Garrafa Térmica Neon",
+    "categoria": "esporte",
+    "preco": 449.9,
+    "desconto": 0,
+    "descricao": "Garrafa Térmica Neon: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-94-1.jpg",
+    "galeria": [
+      "images/produto-94-1.jpg",
+      "images/produto-94-2.jpg",
+      "images/produto-94-3.jpg"
+    ]
+  },
+  {
+    "id": 95,
+    "nome": "Liquidificador Vento",
+    "categoria": "casa",
+    "preco": 599.99,
+    "desconto": 30,
+    "descricao": "Liquidificador Vento: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-95-1.jpg",
+    "galeria": [
+      "images/produto-95-1.jpg",
+      "images/produto-95-2.jpg",
+      "images/produto-95-3.jpg"
+    ]
+  },
+  {
+    "id": 96,
+    "nome": "Hub USB Orion",
+    "categoria": "informatica",
+    "preco": 299,
+    "desconto": 20,
+    "descricao": "Hub USB Orion: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-96-1.jpg",
+    "galeria": [
+      "images/produto-96-1.jpg",
+      "images/produto-96-2.jpg",
+      "images/produto-96-3.jpg"
+    ]
+  },
+  {
+    "id": 97,
+    "nome": "Caixa de Som Aurora",
+    "categoria": "audio ",
+    "preco": 99.9,
+    "desconto": 20,
+    "descricao": "Caixa de Som Aurora: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-97-1.jpg",
+    "galeria": [
+      "images/produto-97-1.jpg",
+      "images/produto-97-2.jpg",
+      "images/produto-97-3.jpg"
+    ]
+  },
+  {
+    "id": 98,
+    "nome": "Boné Trilha",
+    "categoria": "Acessórios",
+    "preco": 149.99,
+    "desconto": 0,
+    "descricao": "Boné Trilha: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-98-1.jpg",
+    "galeria": [
+      "images/produto-98-1.jpg",
+      "images/produto-98-2.jpg",
+      "images/produto-98-3.jpg"
+    ]
+  },
+  {
+    "id": 99,
+    "nome": "Garrafa Térmica Zênite",
+    "categoria": "Esporte",
+    "preco": 599.99,
+    "desconto": 10,
+    "descricao": "Garrafa Térmica Zênite: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-99-1.jpg",
+    "galeria": [
+      "images/produto-99-1.jpg",
+      "images/produto-99-2.jpg",
+      "images/produto-99-3.jpg"
+    ]
+  },
+  {
+    "id": 100,
+    "nome": "Lente Pulse",
+    "categoria": "foto",
+    "preco": 149.99,
+    "desconto": 0,
+    "descricao": "Lente Pulse: produto de alta qualidade, garantia de 12 meses e frete grátis para todo o Brasil.",
+    "imagem": "images/produto-100-1.jpg",
+    "galeria": [
+      "images/produto-100-1.jpg",
+      "images/produto-100-2.jpg",
+      "images/produto-100-3.jpg"
+    ]
+  }
+]

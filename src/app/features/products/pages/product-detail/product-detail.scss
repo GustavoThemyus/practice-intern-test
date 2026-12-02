@@ -1,0 +1,93 @@
+.detalhe {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 32px;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.imagem-principal {
+  width: 100%;
+  border-radius: 12px;
+  display: block;
+}
+
+.miniaturas {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.miniatura {
+  width: 80px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 2px solid transparent;
+
+  &.ativa {
+    border-color: #1f2430;
+  }
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  h2 {
+    margin: 0;
+  }
+
+  button {
+    padding: 14px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    background: #2b8a3e;
+    color: #fff;
+    cursor: pointer;
+  }
+}
+
+.preco {
+  font-size: 1.75rem;
+  color: #2b8a3e;
+}
+
+.oferta {
+  color: #e03131;
+  font-weight: 600;
+}
+
+.relacionados {
+  margin-top: 48px;
+}
+
+.lista-relacionados {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.relacionado {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-bottom: 12px;
+
+  img {
+    width: 100%;
+    display: block;
+  }
+
+  span,
+  strong {
+    padding: 0 12px;
+  }
+}
