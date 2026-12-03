@@ -28,7 +28,7 @@ npm test       # testes unitários (Vitest)
 
 ## O que esperamos de você
 
-Você terá **de 1h a 2h**, ao vivo, com a gente acompanhando. **Não esperamos que você resolva tudo.**
+Você terá **40min**, ao vivo, com a gente acompanhando. **Não esperamos que você resolva tudo.**
 Queremos ver como você **encontra problemas, decide o que atacar primeiro e explica suas escolhas.**
 
 ### Pistas
