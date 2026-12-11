@@ -12,6 +12,7 @@ import { calcularPrecoComDesconto, formatarPreco } from '../../../../shared/util
 })
 export class ProductList implements OnInit {
   private http = inject(HttpClient);
+  private router = inject(Router);
 
   produtos: any = [];
   busca: any = '';
@@ -66,7 +67,13 @@ export class ProductList implements OnInit {
   }
 
   getSeloDesconto(p: any) {
-    return p.desconto > 0 ? 'Desconto' : p.desconto >= 15 ? 'Oferta' : p.desconto >= 30 ? 'Super oferta' : '';
+    return p.desconto > 0
+      ? 'Desconto'
+      : p.desconto >= 15
+        ? 'Oferta'
+        : p.desconto >= 30
+          ? 'Super oferta'
+          : '';
   }
 
   calcularParcelas(p: any) {
@@ -93,7 +100,7 @@ export class ProductList implements OnInit {
   }
 
   abrirProduto(p: any) {
-    window.location.href = '/produtos/' + p.id;
+    this.router.navigate(['/produtos/', p.id]);
   }
 
   // abrirProdutoAntigo(p: any) {
