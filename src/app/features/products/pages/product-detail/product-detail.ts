@@ -2,7 +2,6 @@ import { Component, OnInit, inject } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { ActivatedRoute } from '@angular/router';
 import { interval } from 'rxjs';
-import { ProductList } from '../product-list/product-list';
 import { calcularPrecoComDesconto, formatarPreco } from '../../../../shared/utils/price.utils';
 @Component({
   selector: 'app-product-detail',
@@ -37,8 +36,8 @@ export class ProductDetail implements OnInit {
     return calcularPrecoComDesconto(p.preco, p.desconto);
   }
 
-  formatarPreco(p: any) {
-    return formatarPreco(p.valor);
+  formatarPreco(valor: any) {
+    return formatarPreco(valor);
   }
 
   formatarTempo() {

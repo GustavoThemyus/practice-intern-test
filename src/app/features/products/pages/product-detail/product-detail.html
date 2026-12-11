@@ -17,7 +17,10 @@
     <div class="info">
       <h2>{{ produto.nome }}</h2>
       <p class="descricao">{{ produto.descricao }}</p>
-      <strong class="preco">{{ precoComDesconto(produto) }}</strong>
+      @if (produto.desconto > 0) {
+        <s class="preco-antigo">{{ formatarPreco(produto.preco) }}</s>
+      }
+      <strong class="preco">{{ formatarPreco(precoComDesconto(produto)) }}</strong>
       <p class="oferta">Oferta expira em {{ formatarTempo() }}</p>
       <button type="button" (click)="comprar()">Comprar</button>
     </div>
