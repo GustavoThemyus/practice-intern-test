@@ -21,10 +21,11 @@ export class ProductDetail implements OnInit {
   ngOnInit() {
     this.route.paramMap.subscribe((params) => {
       const id = params.get('id');
-      this.produto(id);
+      this.carregarProduto(id);
     });
 
-    this.http.get('data/products.json').subscribe((data: any) => {
+    carregarProduto(id: any | null) {
+      this.http.get('data/products.json').subscribe((data: any) => {
       this.produto = data.filter((p: any) => p.id == id)[0];
       this.imagemSelecionada = this.produto.imagem;
       this.relacionados = data.filter((p: any) => p.id != this.produto.id).slice(0, 4);
@@ -34,6 +35,9 @@ export class ProductDetail implements OnInit {
         console.log('oferta expira em', this.tempoRestante);
       });
     });
+
+    }
+
   }
 
   precoComDesconto(p: any) {
