@@ -1,6 +1,6 @@
 import { Component, OnInit, inject } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, Router } from '@angular/router';
 import { interval } from 'rxjs';
 import { calcularPrecoComDesconto, formatarPreco } from '../../../../shared/utils/price.utils';
 @Component({
@@ -11,6 +11,7 @@ import { calcularPrecoComDesconto, formatarPreco } from '../../../../shared/util
 export class ProductDetail implements OnInit {
   private http = inject(HttpClient);
   private route = inject(ActivatedRoute);
+  private router = inject(Router);
 
   produto: any;
   relacionados: any = [];
@@ -61,6 +62,6 @@ export class ProductDetail implements OnInit {
   }
 
   verRelacionado(p: any) {
-    window.location.href = '/produtos/' + p.id;
+    this.router.navigate(['/produtos/', p.id]);
   }
 }
