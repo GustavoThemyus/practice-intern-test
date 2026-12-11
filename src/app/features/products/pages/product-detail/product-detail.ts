@@ -32,7 +32,7 @@ export class ProductDetail implements OnInit, OnDestroy {
   }
 
   ngOnDestroy() {
-    this.relogio?.unsubscribe;
+    this.relogio?.unsubscribe();
   }
 
   carregarProduto(id: any | null) {
