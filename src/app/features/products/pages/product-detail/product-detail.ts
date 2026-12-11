@@ -19,7 +19,10 @@ export class ProductDetail implements OnInit {
   tempoRestante: any = 3600;
 
   ngOnInit() {
-    const id = this.route.snapshot.params['id'];
+    this.route.paramMap.subscribe((params) => {
+      const id = params.get('id');
+      this.produto(id);
+    });
 
     this.http.get('data/products.json').subscribe((data: any) => {
       this.produto = data.filter((p: any) => p.id == id)[0];
