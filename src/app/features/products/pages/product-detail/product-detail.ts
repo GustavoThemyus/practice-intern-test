@@ -3,6 +3,7 @@ import { HttpClient } from '@angular/common/http';
 import { ActivatedRoute } from '@angular/router';
 import { interval } from 'rxjs';
 import { ProductList } from '../product-list/product-list';
+import { calcularPrecoComDesconto, formatarPreco } from '../../../../shared/utils/price.utils';
 @Component({
   selector: 'app-product-detail',
   templateUrl: './product-detail.html',
@@ -11,7 +12,6 @@ import { ProductList } from '../product-list/product-list';
 export class ProductDetail implements OnInit {
   private http = inject(HttpClient);
   private route = inject(ActivatedRoute);
-  private productList = inject(ProductList);
 
   produto: any;
   relacionados: any = [];
@@ -34,7 +34,11 @@ export class ProductDetail implements OnInit {
   }
 
   precoComDesconto(p: any) {
-    return 'R$ ' + this.productList.precoFinal;
+    return calcularPrecoComDesconto(p.preco, p.desconto);
+  }
+
+  formatarPreco(p: any) {
+    return formatarPreco(p.valor);
   }
 
   formatarTempo() {
